@@ -2,7 +2,7 @@
 
 | Formula | Description |
 |---|---|
-| [**spyc**](https://github.com/Tripstack-Corp/spyc) | Keyboard-driven, MCP-native terminal file commander |
+| [**spyc**](https://github.com/Tripstack-Corp/spyc) | Terminal workspace for coding agents, built around a shared file commander |
 | [**rmatrix**](https://github.com/Tripstack-Corp/rmatrix) | Digital rain for modern terminals |
 
 ```sh

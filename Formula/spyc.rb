@@ -1,5 +1,5 @@
 class Spyc < Formula
-  desc "Keyboard-driven, MCP-native terminal file commander"
+  desc "Terminal workspace for coding agents, built around a shared file commander"
   homepage "https://github.com/Tripstack-Corp/spyc"
   version "2.4.0"
   license "BSD-3-Clause"
