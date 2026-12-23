@@ -1,7 +1,7 @@
 class Spyc < Formula
   desc "Terminal workspace for coding agents, built around a shared file commander"
   homepage "https://github.com/Tripstack-Corp/spyc"
-  version "2.4.0"
+  version "2.4.1"
   license "BSD-3-Clause"
 
   # `brew install --HEAD spyc` builds the CURRENT stream (main) from source.
@@ -15,22 +15,22 @@ class Spyc < Formula
     # name it because `on_macos` itself may not carry a url/sha256 (brew audit).
     on_arm do
       url "https://github.com/Tripstack-Corp/spyc/releases/download/v#{version}/spyc-v#{version}-macos-universal.tar.gz"
-      sha256 "471392f5878a25a3fd255e9c442ea7d73babd5f17f4e30537097bef5d7c1fe7c"
+      sha256 "f7afe9bb2b5c8070a97df60c6697ea2d0fcb475c5c14a869ffa9710471fe7f08"
     end
     on_intel do
       url "https://github.com/Tripstack-Corp/spyc/releases/download/v#{version}/spyc-v#{version}-macos-universal.tar.gz"
-      sha256 "471392f5878a25a3fd255e9c442ea7d73babd5f17f4e30537097bef5d7c1fe7c"
+      sha256 "f7afe9bb2b5c8070a97df60c6697ea2d0fcb475c5c14a869ffa9710471fe7f08"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Tripstack-Corp/spyc/releases/download/v#{version}/spyc-v#{version}-linux-x86_64.tar.gz"
-      sha256 "fb8c7cf9ca21a77bb57dde48c5ffe36281547d43f7db954734eb07c37c330706"
+      sha256 "bced0aa8f2ab65d1f27ac53d2f6b75cdd86f94920059bc9c8e255e1ed74fbe5d"
     end
     on_arm do
       url "https://github.com/Tripstack-Corp/spyc/releases/download/v#{version}/spyc-v#{version}-linux-aarch64.tar.gz"
-      sha256 "a62396f61f156487769ee942eb962cc82197e3bd88e861a7f528f81c12969f3d"
+      sha256 "cc3c6f3f0fccbd3ca130f27a76d06adcf1a625cf125d8670afe3991434694e9a"
     end
   end
 
