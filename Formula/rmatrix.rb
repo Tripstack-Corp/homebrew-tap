@@ -2,7 +2,7 @@
 class Rmatrix < Formula
   desc "Digital rain for modern terminals"
   homepage "https://github.com/Tripstack-Corp/rmatrix"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   # `brew install --HEAD rmatrix` builds main from source. Declared before the
@@ -15,22 +15,22 @@ class Rmatrix < Formula
   on_macos do
     on_arm do
       url "https://github.com/Tripstack-Corp/rmatrix/releases/download/v#{version}/rmatrix-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "697b0d641abb8df89e9a258853635f9e4c8a8cd1cd2a7a4005e51c87c2ecf431"
+      sha256 "2eb8c83f50bb24fc7349bbafbc35955bc46df6138e887a46a5e1bc4b52e536aa"
     end
     on_intel do
       url "https://github.com/Tripstack-Corp/rmatrix/releases/download/v#{version}/rmatrix-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "2908497c3d9e0a78566fae548ce7467cb3bfff354c8b72e6a9dc7d73c154df64"
+      sha256 "2f352ba6058307b4c90f02822028be8b6b1a8e00ad4a1098d63ae70807da67dc"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Tripstack-Corp/rmatrix/releases/download/v#{version}/rmatrix-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4c26d2865afdad33eee71fd14e483b7c323fa518e89824a8e12e81ff13f01caa"
+      sha256 "3722c5be756b6d008d57cd33e8af2949aaafb1a9c2a19f59ddcbf6cd4e579bba"
     end
     on_intel do
       url "https://github.com/Tripstack-Corp/rmatrix/releases/download/v#{version}/rmatrix-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "95e84789a9f074bce9ec8bbed68312b496891a5d379a319c60ec54a1ae192cc7"
+      sha256 "ddfcef14bdea73989469207c55be1c48598aeb8e5fc148cc6e1af2afc313394f"
     end
   end
 
